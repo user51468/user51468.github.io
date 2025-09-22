@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Car & Engine Related Examples</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      td {
+        vertical-align: middle;
+      }
+      th {
+        text-align: center;
+      }
+      audio {
+        width: 20vw;
+        min-width: 100px;
+        max-width: 250px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container pt-5 mt-5 shadow p-5 mb-5 bg-white rounded">
+        <h1 style="text-align:center">Car & Engine Related Examples</h1>
+      <div class="container pt-3 table-responsive">
+        <table class="table table-hover mx-auto" style="width:80%">
+          <thead>
+            <tr>
+              <th style="text-align:center">Input</th>
+              <th style="text-align:center">Synthesized Audio</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>origin input: A vehicle engine running idle then revving several times before a car door slams shut
+                <br>structured: &lt;vehicle engine idle & start&gt;@&lt;vehicle engine revving & mid&gt;@&lt;car door slamming & end&gt;</td>
+              <td>
+                <audio controls controlslist="nodownload">
+                  <source src="data/t2a/1_maa2.wav" type="audio/wav">
+                  Your browser does not support the audio element.
+                </audio>
+              </td>
+            </tr>
+            <tr>
+              <td>A motorcycle revving by quickly twice</td>
+              <td>
+                <audio controls controlslist="nodownload">
+                  <source src="data/dual_comparison/dual/A-motorcycle-revving-by-quickly-twice.wav" type="audio/wav">
+                  Your browser does not support the audio element.
+                </audio>
+              </td>
+            </tr>
+            <tr>
+              <td>A car moves quickly and is followed by someone walking and other cars</td>
+              <td>
+                <audio controls controlslist="nodownload">
+                  <source src="data/dual_comparison/dual/A-car-moves-quickly-and-is-followed-by-someone-walking-and-other-cars.wav" type="audio/wav">
+                  Your browser does not support the audio element.
+                </audio>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </body>
+</html>
